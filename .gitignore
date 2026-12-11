@@ -1,0 +1,10 @@
+# Local order data
+data/orders.json
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Test and virtual-environment artifacts
+.pytest_cache/
+.venv/
