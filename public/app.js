@@ -19,12 +19,15 @@ async function loadMenu() {
 }
 
 function renderMenu() {
-  const query = document.getElementById("search").value.trim();
+  const query = document.getElementById("search").value.trim().toLowerCase();
   const grid = document.getElementById("menu");
   grid.innerHTML = "";
 
   const visible = menu.filter(
-    (item) => item.name.includes(query) || item.description.includes(query)
+    (item) =>
+      item.name.toLowerCase().includes(query) ||
+      item.description.toLowerCase().includes(query) ||
+      item.tags.some((tag) => tag.toLowerCase().includes(query))
   );
 
   if (visible.length === 0) {
