@@ -37,7 +37,7 @@ function renderMenu() {
 
   for (const item of visible) {
     const card = document.createElement("article");
-    card.className = "card" + (item.soldOut ? " sold-out" : "");
+    card.className = "card" + (item.available === false ? " sold-out" : "");
     card.innerHTML = `
       <div class="card-art" style="background:${item.color}">${item.emoji}</div>
       <div class="card-body">
@@ -46,8 +46,8 @@ function renderMenu() {
         <div class="tags">${item.tags.map((t) => `<span class="tag">${t}</span>`).join("")}</div>
         <div class="card-foot">
           <span class="price">${money(item.price)}</span>
-          ${item.soldOut ? '<span class="badge">Sold out</span>' : ""}
-          <button class="btn add" data-id="${item.id}" ${item.soldOut ? "disabled" : ""}>Add</button>
+          ${item.available === false ? '<span class="badge">Sold out</span>' : ""}
+          <button class="btn add" data-id="${item.id}" ${item.available === false ? "disabled" : ""}>Add</button>
         </div>
       </div>`;
     grid.appendChild(card);

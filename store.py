@@ -37,7 +37,7 @@ def place_order(customer, lines):
         item = menu.get(line["id"])
         if item is None:
             raise ValueError(f"We don't have anything called {line['id']}")
-        if item.get("sold_out"):
+        if item.get("available", True) is False:
             raise ValueError(f"Sorry, {item['name']} is sold out")
 
     quote = quote_order(lines, menu)
