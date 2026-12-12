@@ -36,6 +36,15 @@ class Handler(SimpleHTTPRequestHandler):
         if path == "/api/menu":
             return self._send_json(list(load_menu().values()))
 
+        if path == "/api/config":
+            return self._send_json(
+                {
+                    "tax_rate": config.TAX_RATE,
+                    "discount_rate": config.DISCOUNT_RATE,
+                    "discount_threshold": config.DISCOUNT_THRESHOLD,
+                }
+            )
+
         if path == "/api/orders":
             return self._send_json(all_orders())
 

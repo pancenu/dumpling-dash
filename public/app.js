@@ -1,28 +1,30 @@
 // Dumpling Dash front end. Vanilla JS, no build step. -J
 
-const TAX_RATE = 0.095;
-const DISCOUNT_RATE = 0.15;     // Lin's new flyer says 15%
-const DISCOUNT_THRESHOLD = 100;
-
 let menu = [];
 const cart = {}; // item id -> quantity
+let pricingConfig = null;
+let quoteRequestId = 0;
 
 function money(amount) {
   return "$" + amount.toFixed(2);
 }
 
-function percentageCents(amountCents, rate) {
-  const [whole, fraction = ""] = String(rate).split(".");
-  const denominator = 10 ** fraction.length;
-  const numerator = Number(whole) * denominator + Number(fraction || 0);
-  return Math.floor((amountCents * numerator * 2 + denominator) / (2 * denominator));
-}
-
 async function loadMenu() {
-  const res = await fetch("/api/menu");
-  menu = await res.json();
+  const menuRes = await fetch("/api/menu");
+  if (!menuRes.ok) throw new Error("Menu request failed");
+  menu = await menuRes.json();
   renderMenu();
   renderCart();
+
+  try {
+    const configRes = await fetch("/api/config");
+    if (!configRes.ok) throw new Error("Config request failed");
+    pricingConfig = await configRes.json();
+    document.getElementById("discount-promo").textContent =
+      `🎉 ${pricingConfig.discount_rate * 100}% off orders of $${pricingConfig.discount_threshold} or more!`;
+  } catch (err) {
+    document.getElementById("error").textContent = "Couldn't load pricing information.";
+  }
 }
 
 function renderMenu() {
@@ -76,27 +78,7 @@ function setQuantity(id, value) {
   renderCart();
 }
 
-// TODO: ask the server via /api/quote instead? Truck wifi is slow though. -J
-function estimate() {
-  let subtotalCents = 0;
-  for (const [id, qty] of Object.entries(cart)) {
-    const item = menu.find((m) => m.id === id);
-    subtotalCents += Math.round(item.price * 100) * qty;
-  }
-  const discountCents =
-    subtotalCents >= DISCOUNT_THRESHOLD * 100
-      ? percentageCents(subtotalCents, DISCOUNT_RATE)
-      : 0;
-  const taxCents = percentageCents(subtotalCents - discountCents, TAX_RATE);
-  return {
-    subtotal: subtotalCents / 100,
-    discount: discountCents / 100,
-    tax: taxCents / 100,
-    total: (subtotalCents - discountCents + taxCents) / 100,
-  };
-}
-
-function renderCart() {
+async function renderCart() {
   const list = document.getElementById("cart-lines");
   list.innerHTML = "";
   const ids = Object.keys(cart);
@@ -113,7 +95,31 @@ function renderCart() {
     list.appendChild(li);
   }
 
-  const q = estimate();
+  const requestId = ++quoteRequestId;
+  if (ids.length === 0) {
+    updateTotals({ subtotal: 0, discount: 0, tax: 0, total: 0 });
+    return;
+  }
+
+  try {
+    const res = await fetch("/api/quote", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        lines: ids.map((id) => ({ id, qty: cart[id] })),
+      }),
+    });
+    if (!res.ok) throw new Error("Quote request failed");
+    const quote = await res.json();
+    if (requestId === quoteRequestId) updateTotals(quote);
+  } catch (err) {
+    if (requestId === quoteRequestId) {
+      document.getElementById("error").textContent = "Couldn't calculate your total.";
+    }
+  }
+}
+
+function updateTotals(q) {
   document.getElementById("subtotal").textContent = money(q.subtotal);
   document.getElementById("discount").textContent = "−" + money(q.discount);
   document.getElementById("tax").textContent = money(q.tax);
