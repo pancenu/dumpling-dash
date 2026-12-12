@@ -1,5 +1,6 @@
 ## Run and test
 
+- Activate the local environment before running the site or tests: PowerShell `\.venv\Scripts\Activate.ps1`; Bash `source .venv/bin/activate`.
 - Run the site: `python3 server.py`, then open `http://localhost:8080`. Never start the server yourself; tell me the command instead.
 - Run the tests: `python3 -m pytest -q` from the repository root.
 

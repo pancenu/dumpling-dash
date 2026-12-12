@@ -69,8 +69,8 @@ function addToCart(id) {
 }
 
 function setQuantity(id, value) {
-  const qty = parseInt(value, 10);
-  if (!qty) {
+  const qty = Number(value);
+  if (!Number.isInteger(qty) || qty < 1) {
     delete cart[id];
   } else {
     cart[id] = qty;
@@ -89,7 +89,7 @@ async function renderCart() {
     const li = document.createElement("li");
     li.innerHTML = `
       <span class="line-name">${item.name}</span>
-      <input class="qty" type="number" value="${cart[id]}" data-id="${id}" aria-label="Quantity of ${item.name}">
+      <input class="qty" type="number" min="1" max="50" step="1" value="${cart[id]}" data-id="${id}" aria-label="Quantity of ${item.name}">
       <span class="line-price">${money(item.price * cart[id])}</span>
       <button class="remove" data-id="${id}" aria-label="Remove ${item.name}">×</button>`;
     list.appendChild(li);

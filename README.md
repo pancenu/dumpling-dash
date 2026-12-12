@@ -2,28 +2,28 @@
 
 Dumpling Dash is a small Python ordering site with a customer storefront and a kitchen screen. It uses only Python's standard library at runtime; `pytest` is used for the test suite.
 
-## Setup on Windows PowerShell
+## Setup on Linux Bash
 
-After cloning the repository, open PowerShell in the repository directory and run:
+After cloning the repository, open a Bash shell in the repository directory and run:
 
-```powershell
-py -m venv .venv
-.\.venv\Scripts\Activate.ps1
-py -m pip install -r requirements.txt
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements.txt
 ```
 
-If PowerShell blocks activation, you can still run the commands below with the virtual-environment interpreter directly, for example `\.venv\Scripts\python.exe -m pytest`.
+If activation is unavailable, you can run commands directly with the virtual-environment interpreter, for example `.venv/bin/python -m pytest`.
 
 ## Run the tests
 
-```powershell
-py -m pytest
+```bash
+python3 -m pytest
 ```
 
 ## Run the site
 
-```powershell
-py server.py
+```bash
+python3 server.py
 ```
 
 Then open <http://127.0.0.1:8080>. The customer ordering page is at `/`, and the kitchen screen is at `/kitchen.html`.
