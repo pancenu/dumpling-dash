@@ -18,7 +18,7 @@ def item_price(item, today=None):
     price = item["price"]
 
     # Dumpling Tuesday: $2 off every potsticker
-    if "potsticker" in item["tags"] and today.weekday() == "Tuesday":
+    if "potsticker" in item["tags"] and today.weekday() == 1:
         price = price - 2
 
     return price
