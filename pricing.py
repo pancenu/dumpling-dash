@@ -3,9 +3,16 @@
 Takes the lines in a customer's cart and works out what they pay.
 """
 from datetime import date
+from decimal import Decimal, ROUND_HALF_UP
+
+from config import TAX_RATE
 
 DISCOUNT_THRESHOLD = 100
-DISCOUNT_RATE = 0.10
+DISCOUNT_RATE = 0.15
+
+
+def cents(amount):
+    return float(Decimal(str(amount)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
 
 
 def item_price(item, today=None):
@@ -32,14 +39,14 @@ def quote_order(lines, menu, today=None):
         subtotal += item_price(item, today) * line["qty"]
 
     discount = 0
-    if subtotal > DISCOUNT_THRESHOLD:
-        discount = subtotal * DISCOUNT_RATE
+    if subtotal >= DISCOUNT_THRESHOLD:
+        discount = cents(subtotal * DISCOUNT_RATE)
 
-    tax = (subtotal - discount) * 0.09  # TODO: pull from config?
-    total = subtotal - discount + tax
+    tax = cents((subtotal - discount) * TAX_RATE)
+    total = cents(subtotal - discount + tax)
 
     return {
-        "subtotal": subtotal,
+        "subtotal": cents(subtotal),
         "discount": discount,
         "tax": tax,
         "total": total,

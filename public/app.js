@@ -1,6 +1,6 @@
 // Dumpling Dash front end. Vanilla JS, no build step. -J
 
-const TAX_RATE = 0.1;           // close enough
+const TAX_RATE = 0.095;
 const DISCOUNT_RATE = 0.15;     // Lin's new flyer says 15%
 const DISCOUNT_THRESHOLD = 100;
 
@@ -9,6 +9,10 @@ const cart = {}; // item id -> quantity
 
 function money(amount) {
   return "$" + amount.toFixed(2);
+}
+
+function cents(amount) {
+  return Math.round((amount + Number.EPSILON) * 100) / 100;
 }
 
 async function loadMenu() {
@@ -76,9 +80,10 @@ function estimate() {
     const item = menu.find((m) => m.id === id);
     subtotal += item.price * qty;
   }
-  const discount = subtotal >= DISCOUNT_THRESHOLD ? subtotal * DISCOUNT_RATE : 0;
-  const tax = (subtotal - discount) * TAX_RATE;
-  return { subtotal, discount, tax, total: subtotal - discount + tax };
+  subtotal = cents(subtotal);
+  const discount = subtotal >= DISCOUNT_THRESHOLD ? cents(subtotal * DISCOUNT_RATE) : 0;
+  const tax = cents((subtotal - discount) * TAX_RATE);
+  return { subtotal, discount, tax, total: cents(subtotal - discount + tax) };
 }
 
 function renderCart() {
