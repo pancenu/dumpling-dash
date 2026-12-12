@@ -1,0 +1,561 @@
+leonardo@tikuna:~
+$ ls shared/projects/
+containerized        leo-prieto-rendercv  msqgisproject  resume-generator
+docPreprocessForLLM  model-comparison     oracle
+leonardo@tikuna:~
+$ ls
+ 2026-06-13-03-35-49.044-VirtualBoxVM-6903.log    MEGA-flprietot.txt
+ 2026-06-13-16-37-24.060-VirtualBoxVM-9965.log    Microsoft
+ 2026-06-14-13-41-32.048-VirtualBoxVM-88888.log   mkdir
+ 2026-06-15-03-43-27.026-VirtualBoxVM-6657.log    mntchroot.sh
+ 2026-06-17-20-47-05.094-VirtualBoxVM-9860.log    Music
+ 2026-06-27-23-32-40.058-VirtualBoxVM-82806.log   nordvpn_service.txt
+ 2026-06-28-22-14-19.003-VirtualBoxVM-2968.log    open-webui
+ 2026-06-28-22-21-41.016-VirtualBoxVM-4405.log    oracle
+ 2026-06-28-22-29-52.066-VirtualBoxVM-5660.log    outlierchatbe.txt
+ 2026-06-28-22-36-55.089-VirtualBoxVM-6189.log    packet
+ 2026-06-28-22-37-19.080-VirtualBoxVM-6544.log    PDF
+ 2026-06-28-22-51-10.032-VBoxHeadless-9149.log    Pictures
+ 2026-06-28-23-03-34.007-VirtualBoxVM-9821.log   'presentation(5).tex'
+ 2026-06-28-23-10-51.019-VirtualBoxVM-17022.log   protonvpn-stable-release_1.0.8_all.deb
+ 2026-06-28-23-28-01.036-VirtualBoxVM-17259.log   Public
+ 2026-06-30-10-49-36.043-VirtualBoxVM-59991.log   __pycache__
+ 2026-06-30-10-54-36.022-VirtualBoxVM-60689.log   qgis_repository
+ 2026-07-07-10-55-58.059-VirtualBoxVM-31256.log   Screenshot_2026-06-12_22-06-04.png
+ 2026-08-04-00-17-41.028-VirtualBoxVM-2974.log    Screenshot_2026-06-16_10-02-19.png
+ anaconda_projects                                Screenshot_2026-06-24_06-02-36.png
+ avvillasMensaje                                  Screenshot_2026-06-24_06-03-09.png
+ borrableConvocatoriasAbiertas.txt                Screenshot_2026-06-24_07-20-54.png
+ carnetTadeoFrontal.pdf                           shared
+ CatalogoNacionaldeEstaciones.gpkg                short
+ codigoTienda.txt                                 slack_pubkey_20251016.gpg
+ collect_newspaper_karel.py                       SofiaDeclaracionBelgica.txt
+ condasettings.txt                                sound_restart.sh
+ contraseñaUtadeo.txt                             store
+ deno                                             sudo
+ Desktop                                          tc_tmp
+ docker                                           Templates
+ Documents                                        testfile0.txt
+ Downloads                                        testfile.txt
+ ecollect.pdf                                     thunderbird
+ eidos-accenture-comunidad-empleo.txt             Untitled
+ fix-intel-audio.sh                               veracrypt-legacy
+ FreeSpace.txt                                    Videos
+ Games                                            voltrem
+ hotmart                                          webuidbLocator.py
+ igac-DistribucionClimas.xml                      Zotero
+ LeonardoPrieto_01.ipynb
+leonardo@tikuna:~
+$ ls shared/projects/ -al
+total 36
+drwxrwxr-x 9 leonardo leonardo 4096 Dec 10 20:18 .
+drwxr-xr-x 9 leonardo root     4096 Dec 11 08:55 ..
+drwxrwxr-x 4 leonardo leonardo 4096 Oct  6 19:47 containerized
+drwxrwxr-x 2 leonardo leonardo 4096 Jul 29 06:45 docPreprocessForLLM
+drwxrwxr-x 5 leonardo leonardo 4096 Nov 15 20:52 leo-prieto-rendercv
+drwxrwxr-x 2 leonardo leonardo 4096 Dec 10 23:36 model-comparison
+drwxrwxr-x 6 leonardo leonardo 4096 Nov  4 18:35 msqgisproject
+drwxrwxr-x 8 leonardo leonardo 4096 Dec  6 11:19 oracle
+drwxrwxr-x 7 leonardo leonardo 4096 Aug  5 12:02 resume-generator
+leonardo@tikuna:~
+$ cd oracle
+leonardo@tikuna:~/oracle
+$ ls
+ 1Z0-1122-26_OCI_AI_Foundations_Associate_Exam_Topics.pdf  'download (7).png'
+ 20261127OCI_AI_Foundations_Associate.pdf                  'download (8).png'
+ 20261206_OCI.pdf                                          'download (9).png'
+ 2.jpg                                                      download.png
+ 3.jpg                                                      dumpling-dash
+ ailabskey                                                  dumpling-dash.zip
+ ailabskey.pub                                              IBMDesign20261206-20-tjpa07.pdf
+ chatgpt_amd64.deb                                         'init-ailabs (0).sh'
+ command.txt                                                init-ailabs.sh
+ D1111078GC10_iris.zip                                      Iris.csv
+'download (10).png'                                         jupyter_access.txt
+'download (11).png'                                         MLDemo1.ipynb
+'download (1).png'                                          MLDemo2.ipynb
+'download (2).png'                                          oracle_vault
+'download (3).png'                                          ou-generativeai-pro
+'download (4).png'                                          public_IP_Address
+'download (5).png'                                          src
+'download (6).png'                                          ssh_connection.sh
+leonardo@tikuna:~/oracle
+$ ls -al
+total 485628
+drwxrwxr-x 8 leonardo leonardo      4096 Dec  6 11:19  .
+drwxrwxr-x 9 leonardo leonardo      4096 Dec 10 20:18  ..
+-rw-rw-r-- 1 leonardo leonardo    266095 Nov 27 12:56  1Z0-1122-26_OCI_AI_Foundations_Associate_Exam_Topics.pdf
+-rw-rw-r-- 1 leonardo leonardo    539574 Dec  6 00:30  20261127OCI_AI_Foundations_Associate.pdf
+-rw-rw-r-- 1 leonardo leonardo    539568 Dec  6 01:14  20261206_OCI.pdf
+-rwxr-xr-x 1 leonardo leonardo     43406 Nov 26 21:15  2.jpg
+-rwxr-xr-x 1 leonardo leonardo     48330 Nov 26 21:15  3.jpg
+-rwxr-xr-x 1 leonardo leonardo      1831 Nov 26 21:16  ailabskey
+-rwxr-xr-x 1 leonardo leonardo       404 Nov 26 21:15  ailabskey.pub
+-rw-rw-r-- 1 leonardo leonardo 492303866 Dec  6 11:19  chatgpt_amd64.deb
+-rw-rw-r-- 1 leonardo leonardo     13446 Nov 26 21:49  command.txt
+-rwxr-xr-x 1 leonardo leonardo      1263 Nov 26 21:15  D1111078GC10_iris.zip
+-rw-rw-r-- 1 leonardo leonardo    227168 Nov 27 16:14 'download (10).png'
+-rw-rw-r-- 1 leonardo leonardo    233441 Nov 27 16:18 'download (11).png'
+-rw-rw-r-- 1 leonardo leonardo    227309 Nov 27 14:08 'download (1).png'
+-rw-rw-r-- 1 leonardo leonardo    233178 Nov 27 14:08 'download (2).png'
+-rw-rw-r-- 1 leonardo leonardo    241559 Nov 27 14:08 'download (3).png'
+-rw-rw-r-- 1 leonardo leonardo    228888 Nov 27 14:09 'download (4).png'
+-rw-rw-r-- 1 leonardo leonardo    199332 Nov 27 15:01 'download (5).png'
+-rw-rw-r-- 1 leonardo leonardo    224456 Nov 27 15:04 'download (6).png'
+-rw-rw-r-- 1 leonardo leonardo    235773 Nov 27 15:17 'download (7).png'
+-rw-rw-r-- 1 leonardo leonardo    242636 Nov 27 15:17 'download (8).png'
+-rw-rw-r-- 1 leonardo leonardo    209430 Nov 27 15:18 'download (9).png'
+-rw-rw-r-- 1 leonardo leonardo    201089 Nov 27 14:05  download.png
+drwxr-xr-x 8 leonardo leonardo      4096 Dec  6 11:37  dumpling-dash
+-rw-rw-r-- 1 leonardo leonardo    120211 Dec  6 09:21  dumpling-dash.zip
+-rw-rw-r-- 1 leonardo leonardo    206633 Dec  6 01:23  IBMDesign20261206-20-tjpa07.pdf
+-rwxr-xr-x 1 leonardo leonardo    262355 Nov 26 21:15 'init-ailabs (0).sh'
+-rwxr-xr-x 1 leonardo leonardo      6611 Nov 26 21:15  init-ailabs.sh
+-rwxr-xr-x 1 leonardo leonardo      5107 Nov 26 21:15  Iris.csv
+-rw-rw-r-- 1 leonardo leonardo       544 Dec  5 19:59  jupyter_access.txt
+-rwxr-xr-x 1 leonardo leonardo     58415 Nov 26 21:15  MLDemo1.ipynb
+-rwxr-xr-x 1 leonardo leonardo     57687 Nov 26 21:15  MLDemo2.ipynb
+drwx------ 3 leonardo leonardo      4096 Dec  4 15:09  .oci
+drwxrwxr-x 3 leonardo leonardo      4096 Nov 27 08:56  oracle_vault
+drwxrwxr-x 7 leonardo leonardo      4096 Dec  7 01:43  ou-generativeai-pro
+-rwxr-xr-x 1 leonardo leonardo       141 Nov 26 21:58  public_IP_Address
+drwxrwxr-x 3 leonardo leonardo      4096 Dec  1 20:41  src
+drwx------ 2 leonardo leonardo      4096 Nov 26 21:21  .ssh
+-rw-rw-r-- 1 leonardo leonardo        64 Nov 27 00:32  ssh_connection.sh
+leonardo@tikuna:~/oracle
+$ cd dumpling-dash/
+leonardo@tikuna:~/oracle/dumpling-dash
+$ ls
+config.py  HANDOFF.md  legacy_pricing.py  public       server.py      store.py  tickets
+data       helpers.py  pricing.py         __pycache__  START_HERE.md  tests
+leonardo@tikuna:~/oracle/dumpling-dash
+$ cd ..
+leonardo@tikuna:~/oracle
+$ cd dumpling-dash/
+leonardo@tikuna:~/oracle/dumpling-dash
+$ ls
+config.py  HANDOFF.md  legacy_pricing.py  public       server.py      store.py  tickets
+data       helpers.py  pricing.py         __pycache__  START_HERE.md  tests
+leonardo@tikuna:~/oracle/dumpling-dash
+$ ls -al
+total 64
+drwxr-xr-x 8 leonardo leonardo 4096 Dec  6 11:37 .
+drwxrwxr-x 8 leonardo leonardo 4096 Dec  6 11:19 ..
+-rw-r--r-- 1 leonardo leonardo  175 Oct  9 02:22 config.py
+drwxr-xr-x 2 leonardo leonardo 4096 Oct  9 02:22 data
+drwxr-xr-x 8 leonardo leonardo 4096 Dec  6 09:21 .git
+-rw-r--r-- 1 leonardo leonardo 1348 Oct  9 02:22 HANDOFF.md
+-rw-r--r-- 1 leonardo leonardo  410 Oct  9 02:22 helpers.py
+-rw-r--r-- 1 leonardo leonardo  396 Oct  9 02:22 legacy_pricing.py
+-rw-r--r-- 1 leonardo leonardo 1203 Oct  9 02:22 pricing.py
+drwxr-xr-x 2 leonardo leonardo 4096 Oct  9 02:22 public
+drwxrwxr-x 2 leonardo leonardo 4096 Dec  6 11:37 __pycache__
+-rw-r--r-- 1 leonardo leonardo 2570 Oct  9 02:22 server.py
+-rw-r--r-- 1 leonardo leonardo 2194 Oct  9 02:22 START_HERE.md
+-rw-r--r-- 1 leonardo leonardo 1861 Oct  9 02:22 store.py
+drwxr-xr-x 2 leonardo leonardo 4096 Oct  9 02:22 tests
+drwxr-xr-x 2 leonardo leonardo 4096 Oct  9 02:22 tickets
+leonardo@tikuna:~/oracle/dumpling-dash
+$ git status
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	__pycache__/
+
+nothing added to commit but untracked files present (use "git add" to track)
+leonardo@tikuna:~/oracle/dumpling-dash
+$ git pull
+There is no tracking information for the current branch.
+Please specify which branch you want to merge with.
+See git-pull(1) for details.
+
+    git pull <remote> <branch>
+
+If you wish to set tracking information for this branch you can do so with:
+
+    git branch --set-upstream-to=<remote>/<branch> main
+
+leonardo@tikuna:~/oracle/dumpling-dash
+$ cat START_HERE.md 
+# 👋 Start here
+
+**From:** Maya Okafor, Product Manager, Dumpling Dash
+**To:** Our new developer (that's you)
+
+Welcome aboard. I'm really glad you're here.
+
+Quick background. Dumpling Dash is one food truck, one very talented chef, and one website. Lin Chen started the truck four years ago and her dumplings have a line around the block most days. Last summer we hired Jordan Reyes to build an online ordering site so people could skip the line. Jordan built it fast, it mostly works, and then Jordan left for a startup three weeks ago.
+
+So now it's yours. And honestly? Customers are starting to notice the cracks.
+
+## Who's who
+
+| | |
+|---|---|
+| **Lin Chen** | Owner and head chef. Cares about two things: the food and her customers. Not technical. Reads every single review. |
+| **Maya Okafor** | Product manager. That's me. I write the tickets, I talk to the angry customers, I have a launch date to hit. |
+| **Jordan Reyes** | The developer who built the site. Smart, fast, allergic to writing things down. Left us `HANDOFF.md` on the way out. Read it, but I can't vouch for it. |
+| **You** | Our new developer. You have a coding agent, Codex, working alongside you. Think of it as a very fast new teammate who also just joined and doesn't know the codebase yet either. |
+
+## The goal
+
+The **Harbor Street Food Festival** is coming up, and Lin wants to advertise online ordering on a giant banner. Before we do that, the site needs to be something we're proud of. Your job is to work through the backlog and ship **v1.0**.
+
+## The backlog
+
+Every ticket is in the `tickets/` folder, numbered in the order I'd like you to tackle them. Each one has:
+
+- **What happened**, usually straight from an unhappy customer or from Lin
+- **What we know**, which is whatever I managed to find out
+- **Done when**, so you know when to stop
+
+The early tickets are about getting your bearings. The middle ones are where customers are hurting. The last one is launch day.
+
+## One more thing
+
+Jordan swore there was one more bug that never made it into a ticket. Something Lin mentioned once. If you find it, there's a free order of potstickers in it for you.
+
+Good luck. Lin's counting on us.
+
+— Maya
+leonardo@tikuna:~/oracle/dumpling-dash
+$ conda list env
+# packages in environment at /media/shared/anaconda3:
+#
+# Name                      Version          Build            Channel
+aext-environments-server    4.20.0           py313h06a4308_0
+pylint-venv                 3.0.3            py313h06a4308_0
+python-dotenv               1.1.0            py313h06a4308_0
+leonardo@tikuna:~/oracle/dumpling-dash
+$ conda env list
+
+# conda environments:
+#
+# * -> active
+# + -> frozen
+base                     /media/shared/anaconda3
+apicalls                 /media/shared/anaconda3/envs/apicalls
+codeinplace              /media/shared/anaconda3/envs/codeinplace
+esritest                 /media/shared/anaconda3/envs/esritest
+opentools                /media/shared/anaconda3/envs/opentools
+py312                    /media/shared/anaconda3/envs/py312
+
+leonardo@tikuna:~/oracle/dumpling-dash
+$ git --version
+git version 2.47.3
+leonardo@tikuna:~/oracle/dumpling-dash
+$ py --version
+Command 'py' not found, but can be installed with:
+sudo apt install pythonpy
+leonardo@tikuna:~/oracle/dumpling-dash
+$ python3 --version
+Python 3.13.5
+leonardo@tikuna:~/oracle/dumpling-dash
+$ ls -al
+total 64
+drwxr-xr-x 8 leonardo leonardo 4096 Dec  6 11:37 .
+drwxrwxr-x 8 leonardo leonardo 4096 Dec  6 11:19 ..
+-rw-r--r-- 1 leonardo leonardo  175 Oct  9 02:22 config.py
+drwxr-xr-x 2 leonardo leonardo 4096 Oct  9 02:22 data
+drwxr-xr-x 8 leonardo leonardo 4096 Dec 11 10:16 .git
+-rw-r--r-- 1 leonardo leonardo 1348 Oct  9 02:22 HANDOFF.md
+-rw-r--r-- 1 leonardo leonardo  410 Oct  9 02:22 helpers.py
+-rw-r--r-- 1 leonardo leonardo  396 Oct  9 02:22 legacy_pricing.py
+-rw-r--r-- 1 leonardo leonardo 1203 Oct  9 02:22 pricing.py
+drwxr-xr-x 2 leonardo leonardo 4096 Oct  9 02:22 public
+drwxrwxr-x 2 leonardo leonardo 4096 Dec  6 11:37 __pycache__
+-rw-r--r-- 1 leonardo leonardo 2570 Oct  9 02:22 server.py
+-rw-r--r-- 1 leonardo leonardo 2194 Oct  9 02:22 START_HERE.md
+-rw-r--r-- 1 leonardo leonardo 1861 Oct  9 02:22 store.py
+drwxr-xr-x 2 leonardo leonardo 4096 Oct  9 02:22 tests
+drwxr-xr-x 2 leonardo leonardo 4096 Oct  9 02:22 tickets
+leonardo@tikuna:~/oracle/dumpling-dash
+$ git status
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	__pycache__/
+
+nothing added to commit but untracked files present (use "git add" to track)
+leonardo@tikuna:~/oracle/dumpling-dash
+$ git status --short
+?? __pycache__/
+leonardo@tikuna:~/oracle/dumpling-dash
+$ ls __pycache__/
+config.cpython-313.pyc  pricing.cpython-313.pyc  store.cpython-313.pyc
+leonardo@tikuna:~/oracle/dumpling-dash
+$ rm -r __pycache__/
+leonardo@tikuna:~/oracle/dumpling-dash
+$ python status
+Command 'python' not found, did you mean:
+  command 'python3' from deb python3
+  command 'python' from deb python-is-python3
+leonardo@tikuna:~/oracle/dumpling-dash
+$ git status                                                                                        
+On branch main
+nothing to commit, working tree clean
+leonardo@tikuna:~/oracle/dumpling-dash
+$ git status --short
+leonardo@tikuna:~/oracle/dumpling-dash
+$ git log --oneline | Measure-Object
+Measure-Object: command not found
+leonardo@tikuna:~/oracle/dumpling-dash
+$ git log --oneline | wc -l
+9
+leonardo@tikuna:~/oracle/dumpling-dash
+$ git log lab-start
+fatal: ambiguous argument 'lab-start': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+leonardo@tikuna:~/oracle/dumpling-dash
+$ git tag lab-start                                                                                 
+leonardo@tikuna:~/oracle/dumpling-dash
+$ ls -l
+total 48
+-rw-r--r-- 1 leonardo leonardo  175 Oct  9 02:22 config.py
+drwxr-xr-x 2 leonardo leonardo 4096 Oct  9 02:22 data
+-rw-r--r-- 1 leonardo leonardo 1348 Oct  9 02:22 HANDOFF.md
+-rw-r--r-- 1 leonardo leonardo  410 Oct  9 02:22 helpers.py
+-rw-r--r-- 1 leonardo leonardo  396 Oct  9 02:22 legacy_pricing.py
+-rw-r--r-- 1 leonardo leonardo 1203 Oct  9 02:22 pricing.py
+drwxr-xr-x 2 leonardo leonardo 4096 Oct  9 02:22 public
+-rw-r--r-- 1 leonardo leonardo 2570 Oct  9 02:22 server.py
+-rw-r--r-- 1 leonardo leonardo 2194 Oct  9 02:22 START_HERE.md
+-rw-r--r-- 1 leonardo leonardo 1861 Oct  9 02:22 store.py
+drwxr-xr-x 2 leonardo leonardo 4096 Oct  9 02:22 tests
+drwxr-xr-x 2 leonardo leonardo 4096 Oct  9 02:22 tickets
+leonardo@tikuna:~/oracle/dumpling-dash
+$ cat START_HERE.md 
+# 👋 Start here
+
+**From:** Maya Okafor, Product Manager, Dumpling Dash
+**To:** Our new developer (that's you)
+
+Welcome aboard. I'm really glad you're here.
+
+Quick background. Dumpling Dash is one food truck, one very talented chef, and one website. Lin Chen started the truck four years ago and her dumplings have a line around the block most days. Last summer we hired Jordan Reyes to build an online ordering site so people could skip the line. Jordan built it fast, it mostly works, and then Jordan left for a startup three weeks ago.
+
+So now it's yours. And honestly? Customers are starting to notice the cracks.
+
+## Who's who
+
+| | |
+|---|---|
+| **Lin Chen** | Owner and head chef. Cares about two things: the food and her customers. Not technical. Reads every single review. |
+| **Maya Okafor** | Product manager. That's me. I write the tickets, I talk to the angry customers, I have a launch date to hit. |
+| **Jordan Reyes** | The developer who built the site. Smart, fast, allergic to writing things down. Left us `HANDOFF.md` on the way out. Read it, but I can't vouch for it. |
+| **You** | Our new developer. You have a coding agent, Codex, working alongside you. Think of it as a very fast new teammate who also just joined and doesn't know the codebase yet either. |
+
+## The goal
+
+The **Harbor Street Food Festival** is coming up, and Lin wants to advertise online ordering on a giant banner. Before we do that, the site needs to be something we're proud of. Your job is to work through the backlog and ship **v1.0**.
+
+## The backlog
+
+Every ticket is in the `tickets/` folder, numbered in the order I'd like you to tackle them. Each one has:
+
+- **What happened**, usually straight from an unhappy customer or from Lin
+- **What we know**, which is whatever I managed to find out
+- **Done when**, so you know when to stop
+
+The early tickets are about getting your bearings. The middle ones are where customers are hurting. The last one is launch day.
+
+## One more thing
+
+Jordan swore there was one more bug that never made it into a ticket. Something Lin mentioned once. If you find it, there's a free order of potstickers in it for you.
+
+Good luck. Lin's counting on us.
+
+— Maya
+leonardo@tikuna:~/oracle/dumpling-dash
+$ ls tickets/ -al
+total 56
+drwxr-xr-x 2 leonardo leonardo 4096 Oct  9 02:22 .
+drwxr-xr-x 7 leonardo leonardo 4096 Dec 11 10:29 ..
+-rw-r--r-- 1 leonardo leonardo 1063 Oct  9 02:22 DD-101-what-did-jordan-leave-us.md
+-rw-r--r-- 1 leonardo leonardo 1183 Oct  9 02:22 DD-102-nobody-can-run-this.md
+-rw-r--r-- 1 leonardo leonardo 1225 Oct  9 02:22 DD-103-house-rules.md
+-rw-r--r-- 1 leonardo leonardo  856 Oct  9 02:22 DD-104-search-is-picky.md
+-rw-r--r-- 1 leonardo leonardo 1310 Oct  9 02:22 DD-105-sold-out-but-sold.md
+-rw-r--r-- 1 leonardo leonardo 1300 Oct  9 02:22 DD-106-charged-more-than-shown.md
+-rw-r--r-- 1 leonardo leonardo 1049 Oct  9 02:22 DD-107-fractions-of-a-cent.md
+-rw-r--r-- 1 leonardo leonardo 1168 Oct  9 02:22 DD-108-four-tax-rates.md
+-rw-r--r-- 1 leonardo leonardo 1115 Oct  9 02:22 DD-109-broken-on-phones.md
+-rw-r--r-- 1 leonardo leonardo 1199 Oct  9 02:22 DD-110-negative-dumplings.md
+-rw-r--r-- 1 leonardo leonardo 1218 Oct  9 02:22 DD-111-lost-order.md
+-rw-r--r-- 1 leonardo leonardo 1045 Oct  9 02:22 DD-112-launch-day.md
+leonardo@tikuna:~/oracle/dumpling-dash
+$ ls -1 tickets/
+DD-101-what-did-jordan-leave-us.md
+DD-102-nobody-can-run-this.md
+DD-103-house-rules.md
+DD-104-search-is-picky.md
+DD-105-sold-out-but-sold.md
+DD-106-charged-more-than-shown.md
+DD-107-fractions-of-a-cent.md
+DD-108-four-tax-rates.md
+DD-109-broken-on-phones.md
+DD-110-negative-dumplings.md
+DD-111-lost-order.md
+DD-112-launch-day.md
+leonardo@tikuna:~/oracle/dumpling-dash
+$ git log online
+fatal: ambiguous argument 'online': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+leonardo@tikuna:~/oracle/dumpling-dash
+$ git log --online
+fatal: unrecognized argument: --online
+leonardo@tikuna:~/oracle/dumpling-dash
+$ git log
+leonardo@tikuna:~/oracle/dumpling-dash
+$ git log --oneline
+leonardo@tikuna:~/oracle/dumpling-dash
+$ codex --version
+codex-cli 0.174.0
+leonardo@tikuna:~/oracle/dumpling-dash
+$ codex
+Disconnected from this task. Any running work continues.
+To reconnect, run:
+  codex resume 01a265d3-93e3-7cb0-92da-d431dac87e2c
+Stop the current turn: run codex agents, select this task, and press x.
+leonardo@tikuna:~/oracle/dumpling-dash
+$ codex
+Disconnected from this task. Any running work continues.
+To reconnect, run:
+  codex resume 01a265d7-86e3-7bd0-921a-b99ac870c8b5
+Stop the current turn: run codex agents, select this task, and press x.
+Token usage so far: total=73,262 input=58,256 (+ 1,442,048 cached) output=15,006 (reasoning 6,010)
+leonardo@tikuna:~/oracle/dumpling-dash
+$ codex
+
+Updating Codex via `sh -c 's=$(curl -fsSL https://chatgpt.com/codex/install.sh) && CODEX_NON_INTERACTIVE=1 eval "$s"'`...
+==> Updating Codex CLI from 0.174.0 to 0.177.1
+==> Detected platform: Linux (x64)
+==> Resolved version: 0.177.1
+==> Downloading Codex CLI
+==> Installing standalone package to /home/leonardo/.codex/packages/standalone/releases/0.177.1-x86_64-unknown-linux-musl
+==> /home/leonardo/.local/bin is already on PATH
+==> Current terminal: codex
+==> Future terminals: open a new terminal and run: codex
+Codex CLI 0.177.1 installed successfully.
+
+🎉 Update ran successfully! Please restart Codex.
+leonardo@tikuna:~/oracle/dumpling-dash
+$ source .venv/bin/activate
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a26646-cedd-7ef2-98c2-75a24a21672f
+Token usage: total=21,710 input=19,780 (+ 168,448 cached) output=1,930 (reasoning 755)
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a266ca-94fe-7a62-a8c5-ba472531d1c7
+Token usage: total=19,986 input=18,757 (+ 71,040 cached) output=1,229 (reasoning 487)
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ /codex
+bash: /codex: No such file or directory
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a266d5-b859-7521-b6cd-c1c2640c5f29
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex                                                                                             
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a266d7-709d-76c3-b7af-e591751abbeb
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ source .venv/bin/activate
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a266db-37c1-7173-8a3f-489fb612688f
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a266e0-a609-7e03-b1c3-07c99d9d6e96
+Token usage: total=12,802 input=11,835 (+ 42,624 cached) output=967 (reasoning 325)
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a266e2-801a-7081-8293-db63c495f62d
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a266e4-6861-7710-b097-132669a003c3
+Token usage: total=6,606 input=5,930 (+ 34,176 cached) output=676 (reasoning 328)
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a266e5-5807-79b2-b1f8-ef26d80606c0
+Token usage: total=18,136 input=16,420 (+ 80,640 cached) output=1,716 (reasoning 644)
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a2679e-6fea-79f2-9951-e7ad2fcfc454
+Token usage: total=28,474 input=23,044 (+ 249,472 cached) output=5,430 (reasoning 2,079)
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a267b9-3acc-71e3-8dc0-1813b52dfd59
+Token usage: total=100,383 input=82,700 (+ 2,275,456 cached) output=17,683 (reasoning 6,583)
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex --sandbox read-only
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a26841-a2ba-7cc2-a685-92730bb50efb
+Token usage: total=5,486 input=4,590 (+ 58,496 cached) output=896 (reasoning 288)
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a26846-9c8f-7240-a661-c61b2d60d1a2
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex --sandbox workspace-write --ask-for-approval on-request
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a26848-6598-7451-a4a9-d8ad14183fea
+Token usage: total=42,352 input=33,939 (+ 591,360 cached) output=8,413 (reasoning 3,689)
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex resume
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a26848-6598-7451-a4a9-d8ad14183fea
+Token usage: total=42,352 input=33,939 (+ 591,360 cached) output=8,413 (reasoning 3,689)
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a26874-0138-7f82-a4cf-fd13c91d6aa0
+Token usage: total=17,508 input=15,186 (+ 193,152 cached) output=2,322 (reasoning 442)
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a26887-33f6-75f1-a72b-21c9e8b09752
+Token usage: total=31,804 input=25,754 (+ 155,392 cached) output=6,050 (reasoning 2,672)
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex resume
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a26887-33f6-75f1-a72b-21c9e8b09752
+Token usage: total=32,210 input=26,134 (+ 170,112 cached) output=6,076 (reasoning 2,672)
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ codex fork
+Disconnected. No turn is running.
+To reconnect, run:
+  codex resume 01a26899-52ce-7cc2-bd50-f5152ddb5ddf
+Token usage: total=43,476 input=36,953 (+ 174,464 cached) output=6,523 (reasoning 3,012)
+(.venv) leonardo@tikuna:~/oracle/dumpling-dash
+$ 

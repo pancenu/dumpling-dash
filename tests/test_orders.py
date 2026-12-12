@@ -1,3 +1,5 @@
+import threading
+
 import pytest
 
 import store
@@ -33,3 +35,25 @@ def test_place_order_accepts_normal_quantity(isolated_store):
 
     assert order["items"][0]["qty"] == 2
     assert order["total"] == 20.81
+
+
+def test_concurrent_orders_get_different_numbers(isolated_store):
+    count = 20
+    ready = threading.Barrier(count)
+    orders = [None] * count
+
+    def place(number):
+        ready.wait()
+        orders[number] = store.place_order(
+            f"Guest {number}", [{"id": "pork-potstickers", "qty": 1}]
+        )
+
+    threads = [threading.Thread(target=place, args=(number,)) for number in range(count)]
+    for thread in threads:
+        thread.start()
+    for thread in threads:
+        thread.join()
+
+    order_numbers = {order["id"] for order in orders}
+    assert len(order_numbers) == count
+    assert len(store.all_orders()) == count
