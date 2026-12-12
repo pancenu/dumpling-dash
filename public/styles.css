@@ -255,3 +255,47 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; margin: 0; }
 .ticket header { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); }
 .ticket-name { font-family: "Fraunces", Georgia, serif; font-size: 20px; margin: 6px 0; }
 .ticket ul { margin: 0; padding-left: 18px; }
+
+@media (max-width: 700px) {
+  .site-header {
+    gap: 12px;
+    padding: 14px 16px;
+  }
+
+  .brand {
+    min-width: 0;
+    gap: 10px;
+  }
+
+  .site-header h1 { font-size: 24px; }
+  .tagline { font-size: 13px; }
+  .staff-link { flex-shrink: 0; font-size: 12px; padding: 7px 10px; }
+
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 24px 16px;
+  }
+
+  .menu-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .cart {
+    position: static;
+    padding: 18px;
+  }
+
+  .cart-lines li {
+    grid-template-columns: minmax(0, 1fr) 56px 70px 24px;
+  }
+
+  .line-name { min-width: 0; overflow-wrap: anywhere; }
+
+  .receipt-wrap { margin: 24px auto; padding: 0 16px; }
+  .receipt { padding: 20px; }
+
+  .kitchen main { padding: 16px; }
+  .tickets { grid-template-columns: minmax(0, 1fr); }
+}
