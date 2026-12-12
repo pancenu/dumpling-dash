@@ -11,8 +11,11 @@ function money(amount) {
   return "$" + amount.toFixed(2);
 }
 
-function cents(amount) {
-  return Math.round((amount + Number.EPSILON) * 100) / 100;
+function percentageCents(amountCents, rate) {
+  const [whole, fraction = ""] = String(rate).split(".");
+  const denominator = 10 ** fraction.length;
+  const numerator = Number(whole) * denominator + Number(fraction || 0);
+  return Math.floor((amountCents * numerator * 2 + denominator) / (2 * denominator));
 }
 
 async function loadMenu() {
@@ -75,15 +78,22 @@ function setQuantity(id, value) {
 
 // TODO: ask the server via /api/quote instead? Truck wifi is slow though. -J
 function estimate() {
-  let subtotal = 0;
+  let subtotalCents = 0;
   for (const [id, qty] of Object.entries(cart)) {
     const item = menu.find((m) => m.id === id);
-    subtotal += item.price * qty;
+    subtotalCents += Math.round(item.price * 100) * qty;
   }
-  subtotal = cents(subtotal);
-  const discount = subtotal >= DISCOUNT_THRESHOLD ? cents(subtotal * DISCOUNT_RATE) : 0;
-  const tax = cents((subtotal - discount) * TAX_RATE);
-  return { subtotal, discount, tax, total: cents(subtotal - discount + tax) };
+  const discountCents =
+    subtotalCents >= DISCOUNT_THRESHOLD * 100
+      ? percentageCents(subtotalCents, DISCOUNT_RATE)
+      : 0;
+  const taxCents = percentageCents(subtotalCents - discountCents, TAX_RATE);
+  return {
+    subtotal: subtotalCents / 100,
+    discount: discountCents / 100,
+    tax: taxCents / 100,
+    total: (subtotalCents - discountCents + taxCents) / 100,
+  };
 }
 
 function renderCart() {

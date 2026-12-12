@@ -26,6 +26,12 @@ def test_big_order_gets_discount():
     assert quote["discount"] == 17.1
 
 
+def test_half_cent_discount_rounds_up():
+    # 11 x $9.50 = $104.50, 15% off = $15.675, which rounds half up to $15.68
+    quote = quote_order([{"id": "pork-potstickers", "qty": 11}], MENU)
+    assert quote["discount"] == 15.68
+
+
 def test_danas_order_has_expected_tax_and_total():
     quote = quote_order([{"id": "pork-potstickers", "qty": 12}], MENU)
     assert quote["tax"] == 9.21

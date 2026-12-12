@@ -33,21 +33,27 @@ def quote_order(lines, menu, today=None):
     lines: [{"id": "pork-potstickers", "qty": 2}, ...]
     menu:  {"pork-potstickers": {...menu item...}, ...}
     """
-    subtotal = 0
+    subtotal = Decimal("0")
     for line in lines:
         item = menu[line["id"]]
-        subtotal += item_price(item, today) * line["qty"]
+        subtotal += Decimal(str(item_price(item, today))) * line["qty"]
 
-    discount = 0
-    if subtotal >= DISCOUNT_THRESHOLD:
-        discount = cents(subtotal * DISCOUNT_RATE)
+    discount = Decimal("0")
+    if subtotal >= Decimal(str(DISCOUNT_THRESHOLD)):
+        discount = (subtotal * Decimal(str(DISCOUNT_RATE))).quantize(
+            Decimal("0.01"), rounding=ROUND_HALF_UP
+        )
 
-    tax = cents((subtotal - discount) * TAX_RATE)
-    total = cents(subtotal - discount + tax)
+    tax = ((subtotal - discount) * Decimal(str(TAX_RATE))).quantize(
+        Decimal("0.01"), rounding=ROUND_HALF_UP
+    )
+    total = (subtotal - discount + tax).quantize(
+        Decimal("0.01"), rounding=ROUND_HALF_UP
+    )
 
     return {
         "subtotal": cents(subtotal),
-        "discount": discount,
-        "tax": tax,
-        "total": total,
+        "discount": cents(discount),
+        "tax": cents(tax),
+        "total": cents(total),
     }
