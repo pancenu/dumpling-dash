@@ -9,7 +9,7 @@ from pathlib import Path
 
 import config
 from pricing import quote_order
-from store import all_orders, get_order, load_menu, place_order
+from store import all_orders, get_order, load_menu, place_order, validate_quantities
 
 PUBLIC_DIR = Path(__file__).parent / "public"
 
@@ -63,7 +63,12 @@ class Handler(SimpleHTTPRequestHandler):
         # Built this so the front end could ask the server for totals.
         # Never got round to wiring it up. -J
         if path == "/api/quote":
-            return self._send_json(quote_order(data["lines"], load_menu()))
+            try:
+                validate_quantities(data["lines"])
+                quote = quote_order(data["lines"], load_menu())
+            except ValueError as err:
+                return self._send_json({"error": str(err)}, 400)
+            return self._send_json(quote)
 
         if path == "/api/orders":
             try:

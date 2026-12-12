@@ -29,9 +29,22 @@ def _save_orders(orders):
         json.dump(orders, f, indent=2)
 
 
+def validate_quantities(lines):
+    """Reject quantities that cannot represent a valid cart amount."""
+    for line in lines:
+        quantity = line.get("qty") if isinstance(line, dict) else None
+        if (
+            isinstance(quantity, bool)
+            or not isinstance(quantity, int)
+            or not 1 <= quantity <= 50
+        ):
+            raise ValueError("Quantity must be a whole number from 1 to 50")
+
+
 def place_order(customer, lines):
     """Validate a cart, price it, and save it for the kitchen."""
     menu = load_menu()
+    validate_quantities(lines)
 
     for line in lines:
         item = menu.get(line["id"])
