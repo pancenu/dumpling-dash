@@ -1,5 +1,8 @@
 # Dumpling Dash
 
+Lab development of Codex Foundations Course from Oracle University
+[Codex Foundations](https://codex.ouworkshop.com/courses/codex-foundations/)
+
 Dumpling Dash is a small Python ordering site with a customer storefront and a kitchen screen. It uses only Python's standard library at runtime; `pytest` is used for the test suite.
 
 ## Setup on Linux Bash
